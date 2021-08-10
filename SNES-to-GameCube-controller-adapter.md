@@ -1,5 +1,3 @@
-# SNES to GameCube controller adapter
-
 ![Image of adapter](https://github.com/modda-se/wiki/blob/d0fa49b780d9d122042710231401d3987d6ef919/Nintendo/GameCube/SNES%20to%20GameCube%20controller%20adapter/adapter.jpg)
 Code for building a SNES to GameCube controller adapter.
 Also works with the 8Bitdo [Retro Receiver](http://www.8bitdo.com/retro-receiver-snes/)
